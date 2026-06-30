@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR3k0073/T/v1
+canonical_location: https://kanripo.org/bkk/KR3k0073/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  identifiers:
+    krp: KR3k0073
+  tags:
+    kr-categories: KR3k
+  source:
+    repository: tls-texts
+    path: data/tls/KR3k0073.xml
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 1, filename: KR3k0073_001-T.yaml, hash: 'sha256:565fbac5139f99bbc7d4bcbe14e90c565fad183a8f1946fd13660badc9aad650'}
+table_of_contents: []
+hash: sha256:cb422f792795bdcf2634ee6112e0203edfb93916488387b6414529fde6f85694

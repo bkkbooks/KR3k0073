@@ -1,0 +1,15 @@
+canonical_identifier: bkk:krp/KR3k0073/t/v1/juan/1
+seq: 1
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  edition:
+    short: t
+  source:
+    repository: tls-texts
+    path: data/tls/KR3k0073.xml
+hash: sha256:565fbac5139f99bbc7d4bcbe14e90c565fad183a8f1946fd13660badc9aad650
