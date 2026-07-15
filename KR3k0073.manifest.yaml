@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3k0073/v1
 canonical_location: https://kanripo.org/bkk/KR3k0073/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:80d2d927b8deb12efb4a2db45a88623d21d8eb0caa5df4e1fce34edd8ec300b3
 metadata:
   identifiers:
     krp: KR3k0073
@@ -19,4 +19,4 @@ assets:
     filename: KR3k0073_001.yaml
     hash: sha256:565fbac5139f99bbc7d4bcbe14e90c565fad183a8f1946fd13660badc9aad650
 table_of_contents: []
-hash: sha256:9f8cde9a93c1bdbdc3702658ebe03bc0e9b6f2df7970dee1bc9076be6c9b6293
+hash: sha256:82665110fba2cbff6f1932a1a7f8e66712d3f42a23b5c2b3922ac052d0e0269e
